@@ -1,0 +1,16 @@
+{
+  "name": "Todoカレンダー",
+  "short_name": "Todoカレンダー",
+  "description": "カレンダー中心の自分専用Todoアプリ。ルーティン・優先度・メモ・祝日表示。",
+  "lang": "ja",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#f3f4f1",
+  "theme_color": "#2f6d4f",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
